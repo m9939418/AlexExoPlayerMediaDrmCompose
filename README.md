@@ -15,6 +15,14 @@ ExoPlayerMediaDrmCompose 是一個以 **Android Media3（ExoPlayer）+ Widevine 
 
 ---
 
+## Demo
+
+|                    |
+| ------------------ |
+| ![](docs/demo.png) |
+
+---
+
 ## ✨ 專案特色
 
 - ✔ Media3 + ExoPlayer 最新架構
